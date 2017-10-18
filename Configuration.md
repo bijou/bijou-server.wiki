@@ -18,6 +18,12 @@ By default, bijou-server will look for **config.yaml** in the same directory tha
 ### jobs
 * **broker** - Broker URL to RabbitMQ server. This will typically take the form of "amqp://localhost"
 
+### plugins
+Plugins are defined as an array and are formatted to support a number of different options. All plugins (aside from local directories) are considered git repositories, therefore regardless of where they are hosted the rules for branches, tags, and commits are all the same.
+
+> Plugins hosted on GitHub do not need the full url to their, just the repository owner and name separated by a "/".
+
+
 ## Command Line Arguments
 The arguments will override any values defined in a config file. They all follow the rule of "--[group]-[property]" and correspond to the matching property. For the sake of convenience they are all listed below.
 
@@ -29,3 +35,12 @@ The arguments will override any values defined in a config file. They all follow
 * --db-user
 * --db-pass
 * --jobs-broker
+
+## Example
+```yaml
+log:
+    level: debug
+
+db:
+    url: "sqlite://:memory:"
+```
