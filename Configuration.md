@@ -15,7 +15,7 @@ By default, bijou-server will look for **config.yaml** in the same directory tha
 ### db
 * **url** - Connection string containing all relevant info for connecting to a database, for more information see [SQLAlchemy's Documentation on Database URLs](http://docs.sqlalchemy.org/en/latest/core/engines.html#database-urls)
 
-###jobs
+### jobs
 * **broker** - Broker URL to RabbitMQ server. This will typically take the form of "amqp://localhost"
 
 ## Command Line Arguments
